@@ -9,8 +9,8 @@ gb.getRegion(
 	{
 		id: 1
 	}, 
-	function(error, reponse, json){
-		if(!error  && reponse.statusCode == 200){
+	function(error, response, json){
+		if(!error  && response.statusCode == 200){
 			console.dir(json.results.name);
 		}
 	}
@@ -27,8 +27,8 @@ gb.getRegions(
 	{
 		fields: ['name']
 	}, 
-	function(error, reponse, json){
-		if(!error  && reponse.statusCode == 200){
+	function(error, response, json){
+		if(!error  && response.statusCode == 200){
 			console.log('Listing all regions:');
 			json.results.forEach(region => {
 				console.log('\t' + region.name);
